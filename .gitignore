@@ -1,0 +1,30 @@
+# Generated pipeline output — not source
+transcription.txt
+cleaned_transcription.txt
+named_entities.txt
+summary.txt
+keywords.txt
+topics.txt
+classification.txt
+classification.json
+reference_transcription.txt
+language.txt
+audio.mp3
+uploaded_video.mp4
+pages/lda_visualization.html
+lda_visualization.html
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# NLTK/model downloads
+nltk_data/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

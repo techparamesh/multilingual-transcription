@@ -1,0 +1,14 @@
+streamlit
+matplotlib
+faster-whisper
+openai-whisper
+spacy
+nltk
+transformers
+torch
+gensim
+pyLDAvis
+yake
+sentence-transformers
+scikit-learn
+jiwer
